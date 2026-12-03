@@ -192,7 +192,7 @@ if page == "Overview":
             col1, col2, col3, col4 = st.columns(4)
 
             col1.metric(
-                "Total Queries",
+                "Total SQL execution records",
                 f"{int(row['total_queries']):,}"
             )
 
